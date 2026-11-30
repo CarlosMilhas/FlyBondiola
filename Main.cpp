@@ -1,10 +1,12 @@
 #include <iostream>
+#include "Avion.h"
+#include "Vuelo.h"
+#include "Menu.h"
 
-using namespace std;
 
-int main()
-{
-    cout << "Hello world";
+int main() {
+    Menu menu;
+    menu.ejecutar();
 
     return 0;
 }

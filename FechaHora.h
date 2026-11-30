@@ -17,7 +17,7 @@ public:
     int getMinuto() const;
 
     bool esValida() const;
-    long aMinutos() const;
+   int aMinutos() const;
     bool esAnterior(const FechaHora& otra) const;
 
     void cargar();

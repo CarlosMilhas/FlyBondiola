@@ -29,7 +29,15 @@ public:
     int getIdAvion() const;
     EstadoVuelo getEstadoVuelo() const;
     float getPrecioBase() const;
+    bool getBorrar() const;
 
+    void setIdVuelo(int valor);
+    void setNumeroVuelo(const char* valor);
+    void setOrigen(const char* valor);
+    void setDestino(const char* valor);
+    void setIdAvion(int valor);
+    void setPrecioBase(float valor);
+    void setBorrar(bool valor);
     void setSalida(FechaHora valor);
     void setLlegada(FechaHora valor);
     void setEstadoVuelo(EstadoVuelo valor);

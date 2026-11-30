@@ -32,15 +32,25 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="ArchivoVuelo.cpp" />
+		<Unit filename="ArchivoVuelo.h" />
 		<Unit filename="Asiento.h" />
 		<Unit filename="Avion.cpp" />
 		<Unit filename="Avion.h" />
 		<Unit filename="Enums.h" />
+		<Unit filename="Fecha.cpp" />
 		<Unit filename="Fecha.h" />
+		<Unit filename="FechaHora.cpp" />
+		<Unit filename="FechaHora.h" />
+		<Unit filename="Main.cpp" />
+		<Unit filename="Menu.cpp" />
+		<Unit filename="Menu.h" />
+		<Unit filename="MenuVuelos.cpp" />
+		<Unit filename="MenuVuelos.h" />
 		<Unit filename="Pasajero.h" />
 		<Unit filename="Reserva.h" />
+		<Unit filename="Vuelo.cpp" />
 		<Unit filename="Vuelo.h" />
-		<Unit filename="main.cpp" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>

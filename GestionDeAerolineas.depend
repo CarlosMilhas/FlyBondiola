@@ -1,0 +1,58 @@
+# depslib dependency file v1.0
+1796075496 source:c:\users\felix\documents\github\flybondiola\main.cpp
+	<iostream>
+	"Avion.h"
+	"Vuelo.h"
+	"Menu.h"
+
+1796076089 source:c:\users\felix\documents\github\flybondiola\vuelo.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"Vuelo.h"
+
+1796076040 c:\users\felix\documents\github\flybondiola\vuelo.h
+	"Enums.h"
+	"FechaHora.h"
+
+1796071120 c:\users\felix\documents\github\flybondiola\enums.h
+
+1796074693 c:\users\felix\documents\github\flybondiola\fechahora.h
+	"Fecha.h"
+
+1796071120 c:\users\felix\documents\github\flybondiola\fecha.h
+
+1796074644 source:c:\users\felix\documents\github\flybondiola\avion.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"Avion.h"
+
+1796073415 source:c:\users\felix\documents\github\flybondiola\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1796071120 c:\users\felix\documents\github\flybondiola\avion.h
+	"Enums.h"
+
+1796074603 source:c:\users\felix\documents\github\flybondiola\fechahora.cpp
+	<iostream>
+	"FechaHora.h"
+
+1796076090 c:\users\felix\documents\github\flybondiola\menu.h
+
+1796075451 source:c:\users\felix\documents\github\flybondiola\menu.cpp
+	<iostream>
+	"Menu.h"
+	"Avion.h"
+	"Vuelo.h"
+
+1796076004 source:c:\users\felix\documents\github\flybondiola\archivovuelo.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"ArchivoVuelo.h"
+
+1796075969 c:\users\felix\documents\github\flybondiola\archivovuelo.h
+	"Vuelo.h"
+
