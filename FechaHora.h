@@ -1,6 +1,5 @@
-#ifndef FECHAHORA_H
-#define FECHAHORA_H
-
+#ifndef FECHAHORA_H_INCLUDED
+#define FECHAHORA_H_INCLUDED
 #include "Fecha.h"
 
 class FechaHora {
@@ -11,6 +10,7 @@ private:
 
 public:
     FechaHora();
+    FechaHora(Fecha fecha, int hora, int minuto);
 
     Fecha getFecha() const;
     int getHora() const;

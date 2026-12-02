@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.depend
+*.layout
+bin/
+obj/
+*.dat

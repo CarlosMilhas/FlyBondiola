@@ -3,7 +3,8 @@
 
 #include "Enums.h"
 
-class Asiento {
+class Asiento
+{
 private:
     int _idAsiento;
     int _idAvion;
@@ -14,14 +15,17 @@ private:
 public:
     Asiento();
 
+    bool getBorrar() const;
+    void setBorrar(bool valor);
+
     int getIdAsiento() const;
     int getIdAvion() const;
-    const char* getNumeroAsiento() const;
+    const char *getNumeroAsiento() const;
     ClaseServicio getClase() const;
 
     void setIdAsiento(int valor);
     void setIdAvion(int valor);
-    void setNumeroAsiento(const char* valor);
+    void setNumeroAsiento(const char *valor);
     void setClase(ClaseServicio valor);
 
     void cargar();

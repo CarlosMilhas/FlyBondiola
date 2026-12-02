@@ -27,9 +27,6 @@ public:
     bool estaDisponible() const;
     void cargar();
     void mostrar() const;
-
-    bool escribirDisco(int pos);
-    bool leerDisco(int pos);
 };
 
 #endif
